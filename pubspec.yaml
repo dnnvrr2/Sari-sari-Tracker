@@ -1,0 +1,65 @@
+name: sari_sari_tracker
+description: "Offline-first Sari-Sari Store Tracker for neighborhood stores in the Philippines."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+
+  # State management
+  flutter_riverpod: ^2.6.1
+
+  # Offline SQLite database
+  drift: ^2.24.0
+  sqlite3: ^2.7.0
+  sqlite3_flutter_libs: ^0.5.30
+  path_provider: ^2.1.5
+  path: ^1.9.1
+
+  # Identifiers, icons, media & backup
+  uuid: ^4.5.1
+  phosphor_flutter: ^2.1.0
+  image: ^4.5.2
+  crypto: ^3.0.6
+  image_picker: ^1.1.2
+  file_selector: ^1.0.3
+  archive: ^4.0.2
+
+  # Local Sync (LAN / Hotspot, zero internet)
+  shelf: ^1.4.2
+  shelf_web_socket: ^3.0.0
+  web_socket_channel: ^3.0.2
+  cryptography: ^2.7.0
+  bonsoir: ^5.1.10
+  flutter_foreground_task: ^8.17.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  drift_dev: ^2.24.0
+  build_runner: ^2.4.15
+  flutter_launcher_icons: ^0.14.3
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  fonts:
+    - family: NotoSans
+      fonts:
+        - asset: assets/fonts/NotoSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/NotoSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/NotoSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/NotoSans-Bold.ttf
+          weight: 700

@@ -1,0 +1,324 @@
+{
+  "@@locale": "en",
+  "appTitle": "Sari-Sari Tracker",
+  "@appTitle": { "description": "Application title" },
+
+  "welcomeTitle": "Choose your language",
+  "welcomeSubtitle": "You can change this anytime in Settings.",
+  "languageBisaya": "Bisaya (Cebuano)",
+  "languageEnglish": "English",
+  "continueLabel": "Continue",
+
+  "navSell": "Sell",
+  "navItems": "Items",
+  "navReport": "Report",
+  "navSettings": "Settings",
+
+  "commonSave": "Save",
+  "commonCancel": "Cancel",
+  "commonDelete": "Delete",
+  "commonEdit": "Edit",
+  "commonAdd": "Add",
+  "commonClose": "Close",
+  "commonConfirm": "Confirm",
+  "commonUndo": "Undo",
+  "commonAll": "All",
+  "commonSearch": "Search",
+  "commonReset": "Reset",
+  "commonOk": "OK",
+  "commonBack": "Back",
+  "commonYes": "Yes",
+  "commonNo": "No",
+  "commonOptional": "Optional",
+  "commonRestore": "Restore",
+
+  "catDrinks": "Drinks",
+  "catSnacks": "Snacks",
+  "catCannedGoods": "Canned Goods",
+  "catNoodles": "Noodles",
+  "catCoffeeMilk": "Coffee & Milk",
+  "catRiceGrains": "Rice & Grains",
+  "catCondiments": "Condiments & Cooking",
+  "catToiletries": "Toiletries",
+  "catHousehold": "Household",
+  "catOther": "Other",
+
+  "itemsTitle": "Items",
+  "itemsAdd": "Add Item",
+  "itemsEdit": "Edit Item",
+  "itemsDelete": "Delete Item",
+  "itemsDeletedList": "Deleted Items",
+  "itemsRestore": "Restore Item",
+  "itemsSearchHint": "Search items...",
+  "itemsEmptyTitle": "No items yet",
+  "itemsEmptyMessage": "Add your store items so you can start recording sales.",
+  "itemsNoMatchesTitle": "No matching items",
+  "itemsNoMatchesMessage": "Try a different search word or category.",
+  "itemsLowStock": "Low stock",
+  "itemsOutOfStock": "Out of stock",
+  "itemsNegativeStockWarning": "Stock is {count}. Please check and fix the count.",
+  "@itemsNegativeStockWarning": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "itemsStockLeft": "{count} pcs left",
+  "@itemsStockLeft": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "itemsAddStock": "Add Stock",
+  "itemsFixStock": "Fix Stock",
+  "itemsManageCategories": "Categories",
+  "itemsAddCategory": "Add Category",
+  "itemsCategoryName": "Category name",
+  "itemsChooseIcon": "Choose icon",
+  "itemsDeleteConfirmTitle": "Delete this item?",
+  "itemsDeleteConfirmBody": "Past sales for \"{name}\" will stay in your reports. You can restore it later on the Main Phone.",
+  "@itemsDeleteConfirmBody": {
+    "placeholders": { "name": { "type": "String" } }
+  },
+  "itemsAddStockPrompt": "How much stock are you adding?",
+  "itemsAddStockBy": "Add by",
+  "itemsAddStockQuantity": "Quantity to add",
+  "itemsAddStockSummary": "Adding {added} pcs -> New stock: {total} pcs",
+  "@itemsAddStockSummary": {
+    "placeholders": {
+      "added": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "itemsFixStockTitle": "Fix Stock Count",
+  "itemsFixStockPrompt": "Enter the actual number of pieces you counted on the shelf for \"{name}\".",
+  "@itemsFixStockPrompt": {
+    "placeholders": { "name": { "type": "String" } }
+  },
+  "itemsFixStockActualCount": "Actual stock on hand (pieces)",
+  "itemsFixStockCurrent": "Current recorded stock: {count} pcs",
+  "@itemsFixStockCurrent": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "itemsDeletedEmpty": "No deleted items.",
+  "itemsRestoredMessage": "\"{name}\" has been restored.",
+  "@itemsRestoredMessage": {
+    "placeholders": { "name": { "type": "String" } }
+  },
+  "itemsCategoryBuiltIn": "Built-in",
+  "itemsCategoryCustom": "Custom",
+  "itemsEditCategory": "Edit Category",
+  "itemsDeleteCategoryTitle": "Delete this category?",
+  "itemsDeleteCategoryBody": "Items using \"{name}\" will keep their details, and you can assign them another category anytime.",
+  "@itemsDeleteCategoryBody": {
+    "placeholders": { "name": { "type": "String" } }
+  },
+  "itemsPhotoUpdated": "Photo saved.",
+  "itemsPhotoError": "Could not load that image. Please try another photo.",
+  "itemsCountSummary": "{count} items",
+  "@itemsCountSummary": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "itemsOnlyPositiveNumber": "Please enter a number greater than 0.",
+
+  "itemFieldPhoto": "Photo",
+  "itemPhotoCamera": "Take Photo",
+  "itemPhotoGallery": "Choose Photo",
+  "itemPhotoPickFile": "Choose File",
+  "itemPhotoRemove": "Remove Photo",
+  "itemFieldName": "Item name",
+  "itemFieldCategory": "Category",
+  "itemFieldSellingPrice": "Selling price (per piece)",
+  "itemFieldCostPrice": "Cost price (optional)",
+  "itemFieldStock": "Current stock (pieces)",
+  "itemFieldLowStockLevel": "Low-stock warning level",
+  "itemTingiToggle": "Also sell per pack",
+  "itemFieldPiecesPerPack": "Pieces per pack",
+  "itemFieldPackSellingPrice": "Pack selling price",
+  "itemFieldPackCostPrice": "Pack cost price (optional)",
+  "unitPiece": "Piece",
+  "unitPack": "Pack",
+  "unitPerPiece": "per piece",
+  "unitPerPack": "per pack ({count} pcs)",
+  "@unitPerPack": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+
+  "sellTitle": "Sell",
+  "sellEmptyCatalogTitle": "No items to sell yet",
+  "sellEmptyCatalogMessage": "Go to Items to add products first.",
+  "sellCartEmptyTitle": "No items in this sale",
+  "sellCartEmptyMessage": "Tap any item to add it here.",
+  "sellCurrentSale": "Current Sale",
+  "sellTotal": "Total",
+  "sellCashReceived": "Cash received (optional)",
+  "sellChange": "Change",
+  "sellCashShort": "Cash is short by {amount}",
+  "@sellCashShort": {
+    "placeholders": { "amount": { "type": "String" } }
+  },
+  "sellSaveSale": "Save Sale",
+  "sellSavedMessage": "Sale saved ({amount})",
+  "@sellSavedMessage": {
+    "placeholders": { "amount": { "type": "String" } }
+  },
+  "sellUndoneMessage": "Sale undone and stock returned.",
+  "sellClearCart": "Clear",
+  "sellChooseUnit": "How is this sold?",
+  "sellGoToItems": "Go to Items",
+  "sellAddPiece": "+ Piece",
+  "sellAddPack": "+ Pack",
+  "sellViewSale": "View Sale ({count})",
+  "@sellViewSale": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "sellMovePanelLeft": "Move panel left",
+  "sellMovePanelRight": "Move panel right",
+  "sellExactCash": "Exact amount",
+  "sellWillGoNegative": "Note: Stock will go below 0, but the sale will still be saved.",
+
+  "reportTitle": "Report",
+  "reportToday": "Today",
+  "reportThisWeek": "This Week",
+  "reportThisMonth": "This Month",
+  "reportCustomDates": "Custom Dates",
+  "reportTotalSales": "Total Sales",
+  "reportItemsSold": "Items Sold",
+  "reportEstimatedProfit": "Estimated Profit",
+  "reportProfitNote": "Counted only from {costed} of {total} sold items that have a cost price.",
+  "@reportProfitNote": {
+    "placeholders": {
+      "costed": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "reportProfitNone": "Add cost prices to your items to see estimated profit.",
+  "reportBestSellers": "Best Sellers",
+  "reportLowStock": "Low Stock",
+  "reportSalesHistory": "Sales History",
+  "reportExportCsv": "Export CSV",
+  "reportVoidSale": "Void Sale",
+  "reportVoided": "Voided",
+  "reportVoidConfirmTitle": "Void this sale?",
+  "reportVoidConfirmBody": "This sale will be marked voided and all items will be returned to stock.",
+  "reportNoSalesTitle": "No sales in this period",
+  "reportNoSalesMessage": "Sales you record will appear here.",
+  "reportNoBestSellers": "No best sellers yet for this period.",
+  "reportAllStockHealthy": "All items have enough stock.",
+  "reportSaleDetails": "Sale Details",
+  "reportStatusActive": "Completed",
+  "reportSoldSummary": "{units} sold · {amount}",
+  "@reportSoldSummary": {
+    "placeholders": {
+      "units": { "type": "int" },
+      "amount": { "type": "String" }
+    }
+  },
+  "reportCsvSaved": "CSV saved to {path}",
+  "@reportCsvSaved": {
+    "placeholders": { "path": { "type": "String" } }
+  },
+  "reportCsvEmpty": "There are no sales in this period to export.",
+  "reportSaleVoidedMessage": "Sale voided and stock returned.",
+
+  "settingsTitle": "Settings",
+  "settingsStoreSection": "Store & Language",
+  "settingsStoreName": "Store name",
+  "settingsStoreNameHint": "e.g., Ate Nena's Store",
+  "settingsLanguage": "Language",
+  "settingsDisplaySection": "Display Options",
+  "settingsTextSize": "Text size",
+  "settingsTextSizeSmall": "Small",
+  "settingsTextSizeMedium": "Medium",
+  "settingsTextSizeLarge": "Large",
+  "settingsTextSizeExtraLarge": "Extra Large",
+  "settingsItemView": "Item view",
+  "settingsViewGrid": "Grid",
+  "settingsViewList": "List",
+  "settingsItemSize": "Item size",
+  "settingsSalePanelSide": "Sale panel side (tablet & desktop)",
+  "settingsSideLeft": "Left",
+  "settingsSideRight": "Right",
+  "settingsLivePreview": "Preview",
+  "settingsResetDisplay": "Reset to default",
+
+  "settingsBackupSection": "Backup & Restore",
+  "settingsBackupReminder": "Reminder: Back up your store regularly so you never lose your records.",
+  "settingsLastBackup": "Last backup: {date}",
+  "@settingsLastBackup": {
+    "placeholders": { "date": { "type": "String" } }
+  },
+  "settingsNeverBackedUp": "No backup created yet.",
+  "settingsBackupNow": "Create Backup",
+  "settingsRestoreBackup": "Restore Backup",
+  "settingsRestoreHelperBlocked": "Restore can only be done on the Main Phone. Restore there and this device will sync fresh automatically.",
+  "settingsDeviceName": "This device's name",
+  "settingsStoreSaved": "Store name saved.",
+  "settingsDisplayResetDone": "Display options reset to default.",
+  "settingsBackupOverdue": "It has been more than {days} days since your last backup. Please back up now.",
+  "@settingsBackupOverdue": {
+    "placeholders": { "days": { "type": "int" } }
+  },
+  "settingsBackupCreated": "Backup saved to {path}",
+  "@settingsBackupCreated": {
+    "placeholders": { "path": { "type": "String" } }
+  },
+  "settingsRestoreConfirmTitle": "Restore this backup?",
+  "settingsRestoreConfirmBody": "This will replace your current items, sales, photos, and settings with the backup from {date} ({items} items, {sales} sales). Connected family devices will sync fresh automatically.",
+  "@settingsRestoreConfirmBody": {
+    "placeholders": {
+      "date": { "type": "String" },
+      "items": { "type": "int" },
+      "sales": { "type": "int" }
+    }
+  },
+  "settingsRestoreSuccess": "Backup restored successfully.",
+  "settingsRestoreInvalid": "That file is not a valid Sari-Sari Tracker backup.",
+  "settingsPreviewItemName": "3-in-1 Coffee",
+  "settingsPreviewStock": "18 pcs left",
+  "settingsTextScalePercent": "{percent}%",
+  "@settingsTextScalePercent": {
+    "placeholders": { "percent": { "type": "int" } }
+  },
+
+  "syncSectionTitle": "Local Sync (Family Devices)",
+  "syncStatusSynced": "Synced",
+  "syncStatusWaiting": "Waiting to sync ({count})",
+  "@syncStatusWaiting": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "syncStatusNotConnected": "Not connected",
+  "syncNow": "Sync Now",
+  "syncRoleStandalone": "This device only",
+  "syncRoleMain": "Main Phone (Store Records)",
+  "syncRoleHelper": "Helper Device",
+  "syncAllowTitle": "Allow this phone?",
+  "syncAllowBody": "\"{deviceName}\" wants to connect to your store on this Wi-Fi.",
+  "@syncAllowBody": {
+    "placeholders": { "deviceName": { "type": "String" } }
+  },
+  "syncAllowAction": "Allow",
+  "syncDenyAction": "Deny",
+  "syncRemoveDevice": "Remove",
+  "syncAdvancedTitle": "Advanced",
+  "syncManualAddress": "Main Phone address (IP:port)",
+  "syncKeyMismatchTitle": "Different Main Phone detected",
+  "syncKeyMismatchBody": "The device at this address does not match your saved Main Phone. Only reconnect if you changed your Main Phone.",
+  "syncReconnectNewMain": "Reconnect to new Main Phone",
+  "syncRoleDescription": "Choose how this device works on your home or store Wi-Fi (no internet needed).",
+  "syncMainPhoneRunning": "Main Phone sync is active on this Wi-Fi.",
+  "syncMainPhoneAddress": "Address for Advanced setup: {address}",
+  "@syncMainPhoneAddress": {
+    "placeholders": { "address": { "type": "String" } }
+  },
+  "syncPairedDevicesTitle": "Allowed family devices",
+  "syncNoPairedDevices": "No family devices connected yet.",
+  "syncSearchingMain": "Looking for Main Phone on this Wi-Fi...",
+  "syncConnectAction": "Connect",
+  "syncPendingApprovalStatus": "Waiting for Main Phone to tap Allow...",
+  "syncRejectedStatus": "This device was denied or removed by the Main Phone.",
+  "syncInvalidAddress": "Please enter an address like 192.168.1.10:45821",
+  "syncForegroundTitle": "Sari-Sari Store Sync Active",
+  "syncForegroundBody": "Ready for family phones on this Wi-Fi.",
+
+  "errorRequiredField": "Please fill this in.",
+  "errorInvalidPrice": "Please enter a valid price.",
+  "errorInvalidWholeNumber": "Please enter a whole number.",
+  "errorPackSizeTooSmall": "A pack must have at least 2 pieces.",
+  "errorGeneric": "Something went wrong. Please try again."
+}
